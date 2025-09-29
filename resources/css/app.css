@@ -1,0 +1,46 @@
+@import "components/index.scss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .icon-package-price {
+    @apply flex
+          before:content-approval 
+          before:inline-block 
+          before:relative
+          before:top-0.5
+          before:w-[17px] 
+          before:h-[17px]
+          before:mr-2;
+  }
+
+  .icon-certification {
+    @apply h-[100px]
+          object-contain;
+  }
+
+  .icon-springkle {
+    @apply flex
+          mb-[20px]
+          before:content-springkle 
+          before:inline-block 
+          before:relative
+          before:top-0.5
+          before:w-[25px] 
+          before:h-[25px]
+          before:scale-50
+          before:mr-2
+          lg:mb-[30px];
+  }
+
+  .icon-springkle:last-child {
+    @apply mb-0;
+  }
+
+  .icon-springkle p {
+    @apply text-[18px]
+    lg:text-[20px];
+  }
+}

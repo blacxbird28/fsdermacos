@@ -1,0 +1,5 @@
+RewriteEngine on 
+RewriteCond %{HTTP_HOST} ^fsdermacos.co.id$ [NC,OR] 
+RewriteCond %{HTTP_HOST} ^fsdermacos.co.id$ 
+RewriteCond %{REQUEST_URI} !folder/ 
+RewriteRule (.*) /public/$1 [L] 

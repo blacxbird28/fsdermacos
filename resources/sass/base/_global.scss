@@ -1,0 +1,34 @@
+body {
+  font-family: 'Ubuntu', serif;
+  overflow-x: hidden;
+}
+
+.desktop-only {
+  display: block;
+
+  @include tablet {
+    display: none !important;
+  }
+}
+
+.mobile-only {
+  display: none;
+
+  @include tablet {
+    display: block !important;
+  }
+}
+
+.container {
+  @include tablet {
+    width: 90%;
+  }
+}
+
+.trigger {
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  top: -50%;
+  left: 0;
+}

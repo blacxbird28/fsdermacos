@@ -1,0 +1,69 @@
+&__job {
+  position: relative;
+  z-index: 1;
+  padding: 60px 0;
+  @include tablet {
+    padding: 40px 0;
+  }
+
+  &-title {
+    color: $red;
+    @include font-face('Ubuntu', 3.2rem, 700, 36px);
+    text-align: center;
+    margin-bottom: 56px;
+    text-transform: uppercase;
+    @include tablet {
+      font-size: 2.4rem;
+      line-height: 24px;
+      margin-bottom: 40px;
+    }
+  }
+
+  &-content {
+    position: relative;
+    margin-bottom: 72px;
+    @include tablet {
+      margin-bottom: 40px;
+    }
+
+    &-inner {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+  }
+
+  &-more {
+    &-inner { 
+      position: relative;
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      border-radius: 5px;
+      background: $gray6;
+      @include tablet {
+        padding: 10px 14px;
+      }
+    }
+    &-text {
+      color: $gray1;
+      @include font-face('Ubuntu', 1.8rem, 400);
+      float: right;
+      @include tablet {
+        font-size: 1.6rem;
+        float: none;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+    }
+
+    .btn {
+      @include tablet {
+        display: block;
+        width: 170px;
+        margin: 0 auto;
+      }
+    }
+  }
+}

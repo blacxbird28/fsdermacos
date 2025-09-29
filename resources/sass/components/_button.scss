@@ -1,0 +1,36 @@
+.btn {
+  display: inline-block;
+  min-width: 170px;
+  border-radius: 10px;
+  border: 1px solid $red;
+  overflow: hidden;
+  transition: .3s ease all;
+  @include font-face('Ubuntu', 2rem, 500, 30px);
+  text-align: center;
+  text-decoration: none;
+  @include mq(1536px) {
+    font-size: 1.6rem;
+  }
+  @include large {
+    font-size: 1.4rem;
+  }
+  &.red {
+    color: #fff;
+    background: $red;
+    border: 1px solid $red;
+    &:hover {
+      color: $red;
+      background: #fff;
+    }
+  }
+
+  &.white {
+    color: $red;
+    background: #fff;
+    border: 1px solid $red;
+    &:hover {
+      color: #fff;
+      background: $red;
+    }
+  }
+}

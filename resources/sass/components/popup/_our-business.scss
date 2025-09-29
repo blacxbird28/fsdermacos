@@ -1,0 +1,27 @@
+&__our-business {
+  .popup {
+    &__content {
+      &-title {
+        color: $red;
+      }
+
+      &-images {
+        height: 550px;
+        @include tablet {
+          height: 300px;
+        }
+        img {
+          object-fit: cover;
+        }
+      }
+
+      &-text {
+        .btn {
+          display: block;
+          margin: 0 auto;
+          width: 170px;
+        }
+      }
+    }
+  }
+}

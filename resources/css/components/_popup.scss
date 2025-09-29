@@ -1,0 +1,17 @@
+.popup {
+  @apply fixed top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] w-[80%] h-full opacity-0 invisible transition ease-out duration-300 transition-all z-[12];
+
+  &__content {
+    @apply absolute top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] w-full min-h-[300px] bg-primary-white rounded-lg p-[30px] overflow-hidden
+    lg:py-[50px] 
+    lg:px-[40px];
+  }
+
+  &__overlay {
+    @apply fixed top-0 left-0 w-full h-full opacity-0 invisible transition ease-out duration-300 bg-primary-black/50 z-[10];
+  }
+}
+
+.show {
+  @apply opacity-100 visible;
+}

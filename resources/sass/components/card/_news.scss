@@ -1,0 +1,117 @@
+&.news {
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+  height: 290px;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: .3s ease all;
+  margin: 0 auto;
+  @include tablet {
+    margin-bottom: 40px;
+  }
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.19);
+  -webkit-box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.19);
+  -moz-box-shadow: 5px 5px 5px 0px rgba(0,0,0,0.19);
+  } 
+
+  .card {
+    &__images {
+      height: 200px;
+      @include large {
+        height: 180px;
+      }
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  
+    &__label {
+      position: absolute;
+      width: 100%;
+      top: 0;
+      display: flex;
+      padding: 12px;
+      align-items: center;
+      justify-content: space-between;
+      &.end {
+        justify-content: end;
+      }
+      &-new {
+        color: #000;
+        @include font-face('Ubuntu', 1.8rem, 700, 30px);
+        background: #fff;
+        padding: 0 12px;
+      }
+
+      &-like {
+        background: #fff;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+        &-inner {
+          padding: 5px;
+        }
+        &-icon {
+          width: 20px;
+          height: 20px;
+          background: url('/images/icons/icon-love.svg') no-repeat center/cover;
+        }
+      }
+    }
+  
+    &__text {
+      position: absolute;
+      width: 100%;
+      bottom: 0;
+      display: flex;
+      padding: 20px 15px;
+      background: linear-gradient(to top,  rgba(0,0,0,1) 0%,rgba(0,0,0,0) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+
+      align-items: baseline;
+      &-date {
+        margin-right: 20px;
+        @include mq(1536px) {
+          margin-right: 15px;
+        }
+        @include large {
+          margin-right: 10px;
+        }
+        &-month {
+          color: #fff;
+          @include font-face('Ubuntu', 1.6rem, 700);
+        }
+  
+        &-number {
+          color: #fff;
+          @include font-face('Ubuntu', 2.4rem, 700);
+        }
+      }
+  
+      &-detail {
+  
+      }
+  
+      &-title {
+        display: flex;
+        height: 65px;
+        align-items: center;
+        p {
+          color: #fff;
+          @include font-face('Ubuntu', 1.6rem, 700);
+        }
+      }
+  
+      &-desc {
+        color: #fff;
+        @include font-face('Ubuntu', 1.2rem, 400);
+      }
+    }
+  }
+}

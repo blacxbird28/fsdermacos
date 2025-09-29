@@ -1,0 +1,132 @@
+&.job {
+  position: relative;
+  max-width: 355px;  
+  height: 295px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 15px;
+  box-shadow: 0px 4px 4px 0px #36050540;
+  padding: 23px 25px;
+  margin: 0 auto 20px;
+
+  .card {
+    &__top {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    &__logo {
+      border-radius: 15px;
+      overflow: hidden;
+      img {
+        width: 100%;
+      }
+    }
+
+    &__title {
+      &-name {
+        color: #000;
+        @include font-face('Ubuntu', 2em, 700, 30px);
+        text-decoration: none;
+        @include tablet {
+          font-size: 1.8rem;
+        }
+      }
+
+      &-company {
+        color: #000;
+        @include font-face('Ubuntu', 1.8rem, 400, 20px);
+        @include tablet {
+          font-size: 1.6rem;
+        }
+      }
+    }
+    
+
+    &__text {
+      &-detail {
+        position: relative;
+        margin-bottom: 24px;
+        ul {
+          li {list-style: none;
+            p {
+              color: #000;
+              @include font-face('Ubuntu', 1.6rem, 400, 30px);
+              @include tablet {
+                font-size: 1.4rem;
+              }
+            }
+          }
+        }
+
+        &-info {
+          &.type,
+          &.category,
+          &.location {
+            &::before {
+              content: "";
+              position: relative;
+              display: inline-block;
+              width: 20px;
+              height: 20px;
+              margin-right: 7px;
+              top: 5px;
+            }
+          }
+
+          &.type {
+            &::before {
+              background: url('/images/icons/icon-jobs.png') center/cover no-repeat;
+            }
+          }
+          &.category {
+            &::before {
+              background: url('/images/icons/icon-building.png') center/cover no-repeat;
+            }
+          }
+          &.location {
+            &::before {
+              background: url('/images/icons/icon-location.png') center/cover no-repeat;
+            }
+          }
+        }
+      }
+    }
+
+
+    &__action {
+      &-btn {
+        display: block;
+        width: 100%;
+        border-radius: 10px;
+        border: 1px solid $red;
+        overflow: hidden;
+        transition: .3s ease all;
+        @include font-face('Ubuntu', 1.6rem, 500, 30px);
+        text-align: center;
+        text-decoration: none;
+        @include tablet {
+          font-size: 1.4rem;
+        }
+        &.red {
+          color: #fff;
+          background: $red;
+          &:hover {
+            color: $red;
+            background: #fff;
+          }
+        }
+
+        &.white {
+          color: $red;
+          background: #fff;
+          &:hover {
+            color: #fff;
+            background: $red;
+          }
+        }
+      }
+    }
+  }
+}

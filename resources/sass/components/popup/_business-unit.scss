@@ -1,0 +1,35 @@
+&__business-unit {
+  .popup {
+
+    &__content {
+      position: relative;
+      background: #fff url('/images/background/bg-pattern-3.png') left/contain no-repeat;
+
+      &-title {
+        color: $red;
+        @include font-face('Ubuntu', 3.2rem, 700, 36px);
+        margin-bottom: 20px;
+      }
+
+      &-images {
+        height: 525px;
+        @include tablet {
+          height: 300px;
+        }
+
+        img {
+          object-fit: cover;
+        }
+      }
+
+      &-sub {
+        margin-bottom: 0;
+        p {
+          color: $gray1;
+          @include font-face('Ubuntu', 1.6rem, 400, 28px);
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+}

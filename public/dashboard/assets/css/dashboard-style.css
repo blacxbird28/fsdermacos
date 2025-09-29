@@ -1,0 +1,11 @@
+.modal #products__show-images {
+  height: 150px;
+}
+
+.table-responsive {
+  overflow-x: hidden;
+}
+
+.table-responsive.overflow-x {
+  overflow-x: scroll;
+}

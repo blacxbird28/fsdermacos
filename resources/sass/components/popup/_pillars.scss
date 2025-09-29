@@ -1,0 +1,10 @@
+&__pillars {
+  .popup {
+    &__content {
+      padding: 40px 60px;
+      @include tablet {
+        padding: 50px 20px;
+      }
+    }
+  }
+}
